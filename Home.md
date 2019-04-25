@@ -37,7 +37,7 @@ Customizer - it's like magic!
   * Blueboard :blue_book:
   * Material :sparkles:
   * KindaDark :8ball:
-*theme creator
+* theme creator
 
 
 **...to your site without any backend coding or config settings.**
